@@ -4,13 +4,15 @@
 <h1 align="center"> <code>react-native-location</code> </h1>
  </p>
 
+[English](./README_en.md) | **简体中文**
+
 本项目基于 [react-native-location](https://github.com/timfpark/react-native-location) 开发，为 React Native 鸿蒙（OpenHarmony/HarmonyOS）适配版本。
 
 该三方库适配后支持直接从 npm 下载，新的包名为：`@react-native-ohos/react-native-location`，版本所属关系如下：
 
 | 三方库名称 | 三方库版本（npm地址） | 发布信息 | 支持RN版本 | Autolink | 编译API版本 | 社区基线版本 | 源码地址 |
 | ------------ | ------------ | ------------------------------ | ------------- | ------------- |------------------------ | ------------- | ------------- |
-| @react-native-ohos/react-native-location | [~1.0.0(开发中)](https://www.npmjs.com/package/@react-native-ohos/react-native-location) | 见发布记录 | 0.72.*/ 0.77.*/ 0.82.*/ 0.84.*/ | 是 | API12+ | 2.5.0 | [master](https://github.com/timfpark/react-native-location) |
+| @react-native-ohos/react-native-location | [~1.0.0(开发中)](https://www.npmjs.com/package/@react-native-ohos/react-native-location) | 见发布记录 | 0.72.*/ 0.77.*/ 0.82.*/ 0.84.*/ 0.86.*/ | 是 | API12+ | 2.5.0 | [master](https://github.com/timfpark/react-native-location) |
 
 ## 简介
 
@@ -42,7 +44,7 @@ yarn add @react-native-ohos/react-native-location
 
 |  | 是否支持autolink | RN框架版本 |
 |--------------------------------------|-----------------|------------|
-| ~1.0.0(开发中) | Yes | 0.72/0.77/0.82/0.84 |
+| ~1.0.0(开发中) | Yes | 0.72/0.77/0.82/0.84/0.86 |
 
 使用AutoLink的工程需要根据该文档配置，Autolink框架指导文档：https://gitcode.com/CPF-RN/ohos_react_native/blob/master/docs/zh-cn/Autolinking.md
 
@@ -166,6 +168,7 @@ ohpm install
 2. RNOH: 0.77.18; SDK: HarmonyOS 6.0.0 Release SDK; IDE: DevEco Studio 6.0.0.858; ROM: 6.0.0.112;
 3. RNOH: 0.82.7; SDK: HarmonyOS 6.0.0 Release SDK; IDE: DevEco Studio 6.0.0.858; ROM: 6.0.0.112 SP12;
 4. RNOH: 0.84.1; SDK: HarmonyOS 6.0.2 Release SDK; IDE: 6.0.2 Release; ROM:7.0.0.100 SP9;
+5. RNOH: 0.86.1; SDK: HarmonyOS 6.0.2 Release SDK; IDE: DevEco Studio 26.0.0 Release; ROM:6.0.0.120;
 
 ### 使用限制
 
